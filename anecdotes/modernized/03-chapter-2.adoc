@@ -105,7 +105,7 @@ reign that it became a marked feature of the time.
 To men like the Puritans, says Green, in his [.book-title]#History of the English People#,
 who looked on the world about them and the soul within them as
 battle-fields for a never-ceasing contest between God and the devil,
-it was natural enough to ascribe every evil that happened to many,
+it was natural enough to ascribe every evil that happened to man,
 either in soul or body, to the invisible agency of the spirit of ill.
 A share of his supernatural energies was the bait by which
 he was held to lure the wicked to their own destruction;
@@ -319,7 +319,7 @@ as a plotter to bring in king Charles, in the year 1654,
 and I had nothing but love and good-will to the king,
 and desired the eternal good and welfare of him and all his subjects.
 "`Did you ever hear the like?`"--said Middleton.
-Indeed, said I, you may hear it again, if you will, for you talk of the king,
+No, said I, you may hear it again, if you will, for you talk of the king,
 a company of you.
 But where were you in Oliver`'s days, and what did you do then for him?
 I have more love to the king for his eternal good and welfare than any of you have.
@@ -337,7 +337,7 @@ When George Fox was asked in court whether he would take the oath or not, he rep
 "`You have given me a book to kiss and to swear on,
 and this book which you have given me to kiss, says:
 '`Kiss the Son,`' and the Son says in this book, '`Swear not at all:`' and so says, also,
-the apostle James say as the book says, yet you imprison me.
+the apostle James. I say as the book says, yet you imprison me.
 How come you do not imprison the book for saying so?
 How comes it that the book is at liberty among you which bids me not to swear,
 and yet you imprison me for doing as the book bids me?`"
@@ -442,12 +442,12 @@ and with whose emoluments the spread of such opinions must of necessity interfer
 The license for marriage, the marriage form,
 and the interference of the priests in completing it--the churching of women--the sprinkling
 of infants--the administration of the sacrament--the ceremony of confirmation--the funeral
-service the consecration of churches and churchyards--all forms of prayers and written
+service--the consecration of churches and churchyards--all forms of prayers and written
 sermons--all were of no avail with the Quaker.
 This was accounted atheism and high treason in the eyes of the clergy,
 and all those over whom this influence extended.
 The boldness with which Fox preached these doctrines is shown in his own Journal.
-_The Journal of George Fox_, says Sir James Macintosh,
+_The Journal of George Fox_, says Sir James Mackintosh,
 "`is one of the most extraordinary and instructive documents in the world,
 and no man of competent judgment can peruse it without revering the virtue of the writer.`"
 Here we are presented with the origin of the Quaker
@@ -616,7 +616,7 @@ for the value of one pound sterling and less.
 I know myself a poor widow, that for the tithes of her geese,
 which amounted not to five shillings,
 was about four years kept in prison thirty miles from her house.
-Indeed, hundreds have hereby spilled their innocent blood,
+Yes, hundreds have hereby spilled their innocent blood,
 by dying in the filthy noisome holes and prisons.
 And some of the priests have been so enraged,
 that goods thus ravished could not satisfy them,
@@ -862,15 +862,15 @@ as we could assure the meeting it was not so.
 I thought the chief service we had at that place was to testify against those wild,
 frantic people.`"
 
-[.embedded-content-document]
---
-
 It was not only in Great Britain that Friends suffered
 for the non-payment of tithes at the priests`' demands.
 In Virginia, in 1724,
 Robert Jordan was summoned to appear before the general
 court for non-payment of priest`'s wages.
 He says:
+
+[.embedded-content-document]
+--
 
 At my first appearance, the fierceness of the dragon was felt,
 and his dark power seemed great and terrible,
