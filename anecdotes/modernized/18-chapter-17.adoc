@@ -212,7 +212,7 @@ so neither can it be obtained nor rightly comprehended by man,
 but as he lays down his own wisdom and will,
 so as to be content to be thoroughly subject to God.
 And therefore it was not preached nor can be so practised,
-but by such as find no outward ceremony, no observations, no words--indeed,
+but by such as find no outward ceremony, no observations, no words--yes,
 not the best and purest words,
 even the words of scripture--able to satisfy their weary and afflicted souls;
 because where all this may be, the life, power,
@@ -1011,7 +1011,7 @@ she must come with me to a strange country, where there were no Friends,
 but what God in time might call and gather to himself.
 Upon a little consideration, she said: If the Lord should order it so,
 she must go with her husband, though it were to the wilderness.
-At one time as they were waiting upon the Lord together,
+At one time as we were waiting upon the Lord together,
 she arose and declared that in the name and power of God she consented to be my wife,
 and to go along with me where the Lord should order us; and I said,
 in the fear of the Lord, I receive you as the gift of God to me.
@@ -1450,7 +1450,8 @@ I was informed that this was the entrance to the infernal regions,
 and that hell was beneath me.
 I fled in terror, escaped from the building,
 ran across a large field and halted for breath on
-a style that crossed the fence on the farther side;
+// lint-disable obsolete-spellings
+a stile that crossed the fence on the farther side;
 when a person approached and presented me with something in the shape of a cross,
 bidding me calm my fears and assuring me that while
 I preserved that cross no harm could befall me,
@@ -1498,7 +1499,7 @@ He did not wish to take them to a new country,
 even though it offered many advantages over those they could hope for where they were,
 unless it should be according to the will of his heavenly Father.
 Both he and his wife had this subject much on their minds,
-being deeply exercised that they might know what their duty in this manner was.
+being deeply exercised that they might know what their duty in this matter was.
 While Isaac was still undecided, and his mind full of earnest thought,
 he was favored with a remarkable dream, which he believed was providential,
 and which had the effect of convincing him that his removal to America was in the ordering,
@@ -1767,7 +1768,7 @@ _A Testimony, or Epistle_, sent out by the brethren in London in 1666, says:
 but such as are felt in a measure of the universal Spirit of Truth.`"
 It appears to have been the practice for young Friends not
 to attend such meetings until invited by the older members.
-Joseph Pike mentions his own experience:"`When about twenty years of age,
+Joseph Pike mentions his own experience: "`When about twenty years of age,
 I was invited by Friends to be a member of the men`'s meeting in Cork,
 at which time I was under a religious exercise of mind.
 My conduct was sober, and my exterior plain,
